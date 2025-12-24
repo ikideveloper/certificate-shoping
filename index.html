@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Gift Coupon</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Montserrat:wght@300;400&display=swap"
+          rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f0f0f0;
+            font-family: "Montserrat", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            padding: 16px;
+        }
+
+        .card {
+            background: #f7d86a;
+            aspect-ratio: 2 / 1;
+            width: min(90vw, 900px);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+            position: relative;
+            padding: 5% 8%;
+            overflow: hidden;
+        }
+
+        .content {
+            position: absolute;
+            top: 18%;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80%;
+            text-align: center;
+        }
+
+        .caption {
+            font-size: 0.8rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            margin-bottom: 1.2rem;
+        }
+
+        .details {
+            font-size: 0.7rem;
+            line-height: 1.5;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+        }
+
+        .footer {
+            font-size: 0.5rem;
+            font-style: italic;
+            line-height: 1.5;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+        }
+
+        .line-block {
+            position: absolute;
+            left: 8%;
+            right: 8%;
+            bottom: 28%;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .line {
+            flex: 1;
+            height: 1px;
+            background: #000;
+        }
+
+        .heart-wrapper {
+            position: absolute;
+            left: 50%;
+            bottom: 12%;
+            transform: translateX(-50%);
+            width: 28px;
+            height: 24px;
+        }
+
+        .heart {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transform: rotate(-45deg);
+        }
+
+        .heart::before,
+        .heart::after {
+            content: "";
+            position: absolute;
+            width: 14px;
+            height: 14px;
+            background: #e57373;
+            border-radius: 50%;
+            top: 0;
+            left: 7px;
+            box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.3);
+        }
+
+        .heart::after {
+            left: 0;
+            top: 7px;
+        }
+
+        @media (max-width: 700px) {
+            .card {
+                aspect-ratio: auto;
+                width: min(92vw, 420px);
+                padding: 9% 10% 11%;
+            }
+
+            .content,
+            .line-block,
+            .heart-wrapper {
+                position: static;
+                transform: none;
+                width: 100%;
+            }
+
+            .content {
+                text-align: center;
+            }
+
+            .caption {
+                font-size: 0.75rem;
+                margin-bottom: 0.8rem;
+            }
+
+            .details {
+                font-size: 0.65rem;
+                line-height: 1.5;
+            }
+
+            .footer {
+                font-size: 0.4rem;
+                line-height: 1.5;
+            }
+
+            .line-block {
+                margin: 2.4rem 0 2rem;
+            }
+
+            .heart-wrapper {
+                width: 28px;
+                height: 24px;
+                margin: 0 auto;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="card">
+    <div class="content">
+        <p class="caption">[шурх...шурх...шурх]</p>
+        <p class="details">
+            Сьогодні вночі я чув шурхіт…
+            Це прокидається древнє прокляття: “Мені нема що вдягти” 😱
+            <br>
+            Зняти його можна тільки одним способом:
+            принести в гардероб 3 нові трофеї 🏆🧥👟
+            <br>
+            Правила ритуалу:
+            <br>
+            — обери 3 речі, які тобі подобаються (будь-які категорії) 🛍️
+            <br>
+            — покажи мені їх (посилання/скрін/фото) 📸
+            <br>
+            — я купую, а прокляття відступає 🪄
+
+            <br>
+            Побічний ефект: +100 до впевненості, +50 до настрою, +1 до “вау” 😄✨
+        </p>
+        <p class="footer">
+            <br>Сподіваюсь ці речі будуть легко зніматися 😏<br>
+        </p>
+    </div>
+
+    <div class="line-block">
+        <div class="line"></div>
+    </div>
+
+    <div class="heart-wrapper">
+        <div class="heart"></div>
+    </div>
+</div>
+</body>
+</html>
